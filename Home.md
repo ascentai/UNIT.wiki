@@ -1,4 +1,5 @@
-#object_translation branch
+# object_translation branch
+
 In this branch we will implement some additional loss modifications that I think it will help to have better
 images.
 1. Reconstruction loss for going for one domain to the other. This is kind of what is done in the content-GAN of the Apple paper. Here we will have 2 losses, one from the discriminator and the other from the pixel wise distance.
